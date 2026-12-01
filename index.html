@@ -3,34 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>S Santhosh Kumar — Mechanical Design & Robotics</title>
+<title>S Santhosh Kumar — Mechanical Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0c0f;--panel:#12161b;--line:#262d36;--fg:#e6ebf0;--mute:#8b96a3;--steel:#c9d1d9;--accent:#7fb2d9;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#0a0c0f;--panel:#12161b;--line:#262d36;--fg:#e6ebf0;--mute:#8b96a3;--steel:#c9d1d9;--accent:#38bdf8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.6;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px}
-body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 70% 20%,rgba(10,12,15,.55),var(--bg) 75%);z-index:-1}
-.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--mute)}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,5vw,56px);background:rgba(10,12,15,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header b{letter-spacing:.2em;font-size:.85rem}
-nav a{color:var(--mute);text-decoration:none;margin-left:22px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-family:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Space Grotesk","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.6;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 50% 36%,rgba(56,189,248,.18),transparent 42%),radial-gradient(ellipse at 70% 20%,rgba(10,12,15,.55),var(--bg) 75%);z-index:-1}
+.mono{font-family:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--mute)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;justify-content:flex-end;align-items:center;padding:14px clamp(16px,5vw,56px);background:rgba(10,12,15,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+
+nav a{color:var(--mute);text-decoration:none;margin-left:22px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-family:"JetBrains Mono",ui-monospace,Consolas,monospace}
 nav a:hover{color:var(--fg)}
 section{padding:80px clamp(16px,5vw,56px);max-width:1200px;margin:0 auto}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center;min-height:calc(100vh - 60px);padding-top:30px}
-h1{font-size:clamp(2.6rem,7vw,5.6rem);line-height:1;margin:14px 0 18px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff 0%,#c9d1d9 45%,#6c7783 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--steel);font-size:1.1rem;max-width:34ch}
-.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
-.btn{padding:11px 20px;border:1px solid var(--steel);color:var(--fg);text-decoration:none;font-family:ui-monospace,Consolas,monospace;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
-.btn:hover,.btn.solid{background:linear-gradient(180deg,#e6ebf0,#98a3af);color:#0a0c0f;border-color:#e6ebf0}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:50px;padding-bottom:50px}
+h1{font-size:clamp(2.6rem,7vw,5.6rem);line-height:1;margin:14px 0 18px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(100deg,#ffffff 0%,#bfe6ff 45%,#38bdf8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--steel);font-size:1.1rem;max-width:44ch;margin:0 0 6px}
+.btns{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap;justify-content:center}
+.btn{padding:11px 20px;border:1px solid var(--steel);color:var(--fg);text-decoration:none;font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
+.btn:hover,.btn.solid{background:linear-gradient(90deg,#38bdf8,#0ea5e9);color:#0a0c0f;border-color:#38bdf8}
 .btn.solid:hover{filter:brightness(1.1)}
-#stage{height:min(70vh,560px);position:relative;border:1px solid var(--line);background:radial-gradient(circle at 50% 40%,#1a2028,#0c0f13)}
+.btn.solid{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+#stage{order:2;width:100%;max-width:900px;height:min(52vh,480px);position:relative}
 #stage canvas{width:100%;height:100%;display:block}
-#stage .tag{position:absolute;left:12px;bottom:10px}
+.hero>div:first-child{display:contents}
+.btns{order:3}
 h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:6px 0 28px;font-weight:700}
 .about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
 .about p{color:var(--steel);margin:0 0 14px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{border:1px solid var(--line);background:var(--panel);padding:6px 12px;font-size:.85rem;color:var(--steel)}
+.bom{width:100%;border-collapse:collapse;border:1px solid var(--steel);font-family:"JetBrains Mono",ui-monospace,Consolas,monospace}
+.bom th,.bom td{border:1px solid var(--line);padding:9px 12px;text-align:left;font-size:.8rem;color:var(--steel)}
+.bom th{background:var(--panel);color:var(--mute);letter-spacing:.14em;text-transform:uppercase;font-weight:500}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .card{background:var(--panel);border:1px solid var(--line);transition:.25s}
 .card:hover{border-color:var(--steel);transform:translateY(-4px)}
@@ -42,36 +46,50 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:6px 0 28px;font-weight:700}
 .contact a.big{display:block;font-size:clamp(1.2rem,3.5vw,2rem);color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line);padding:16px 0}
 .contact a.big:hover{color:var(--accent)}
 footer{text-align:center;padding:30px 16px;border-top:1px solid var(--line)}
-@media(max-width:820px){.hero,.about{grid-template-columns:1fr}.hero{min-height:0}#stage{height:50vh}nav a{margin-left:14px}}
+.lab{color:var(--accent)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+.btn.amber{background:transparent;color:var(--accent);border-color:var(--accent)}
+.btn.amber:hover{background:var(--accent);color:#0a0c0f}
+.card{border-top:2px solid var(--accent)}
+
+
+.thumb{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);padding:6px 12px;font-size:.8rem;color:var(--steel);font-family:"JetBrains Mono",ui-monospace,Consolas,monospace}
+
+.bom th{color:var(--accent)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:820px){.about{grid-template-columns:1fr}#stage{height:42vh}nav a{margin-left:14px}}
 </style>
 </head>
 <body>
-<header><b>SSK</b><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<header><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
 <section class="hero">
   <div>
     <div class="mono">[ Portfolio 2026 ] · NIT Calicut</div>
-    <h1>S Santhosh<br>Kumar</h1>
-    <p class="sub">Mechanical engineering student focused on mechanical design, CAD modelling and robotics.</p>
-    <div class="btns"><a class="btn solid" href="#work">View work</a><a class="btn" href="#contact">Contact</a></div>
+    <h1>S Santhosh Kumar</h1>
+    <p class="sub">Mechanical engineering student focused on mechanical design and CAD modelling.</p>
+    <div class="btns"><a class="btn solid" href="#work">View work</a><a class="btn amber" href="Santhosh_Kumar_ME_Resume.pdf" download>Download resume ↓</a><a class="btn" href="#contact">Contact</a></div>
   </div>
-  <div id="stage"><span class="tag mono">Spring.stl · drag-free preview</span></div>
+  <div id="stage"></div>
 </section>
 
 <section id="work">
-  <div class="mono">01 // Work</div><h2>Selected projects</h2>
+  <div class="mono lab">Work</div><h2>Selected projects</h2>
   <div class="grid">
-    <div class="card"><div class="thumb mono">Image placeholder</div><div class="body"><h3>Fin Heat Transfer Simulation</h3><p>Thermal analysis of fins in ANSYS. [Add: fin geometry, material, boundary conditions, results.]</p><span class="mono tools">ANSYS</span></div></div>
-    <div class="card"><div class="thumb mono">Image placeholder</div><div class="body"><h3>6-DOF Robotic Arm</h3><p>Six degree-of-freedom robotic arm modelled in Fusion 360. [Add: joints, actuators, reach, design notes.]</p><span class="mono tools">Fusion 360</span></div></div>
-    <div class="card"><div class="thumb mono">Image placeholder</div><div class="body"><h3>4-Bar Linkage Mechanism</h3><p>Four-bar linkage designed and assembled in Fusion 360. [Add: link lengths, motion study, application.]</p><span class="mono tools">Fusion 360</span></div></div>
+    <div class="card"><div class="thumb mono">PRJ-01 // image placeholder</div><div class="body"><h3>Fin Heat Transfer Simulation</h3><p>Thermal analysis of fins in ANSYS. [Add: fin geometry, material, boundary conditions, results.]</p><span class="mono tools">ANSYS</span></div></div>
+    <div class="card"><div class="thumb mono">PRJ-02 // image placeholder</div><div class="body"><h3>PUMA-Type 6-DOF Manipulator</h3><p>Six revolute joints, with the kinematic chain defined using Denavit–Hartenberg parameters. Motion constraints checked for interference across the full range in Fusion 360.</p><span class="mono tools">Fusion 360</span></div></div>
+    <div class="card"><div class="thumb mono">PRJ-03 // image placeholder</div><div class="body"><h3>4-Bar Linkage Mechanism</h3><p>Four-bar linkage designed and assembled in Fusion 360. [Add: link lengths, motion study, application.]</p><span class="mono tools">Fusion 360</span></div></div>
   </div>
 </section>
 
 <section id="about">
-  <div class="mono">02 // About</div><h2>About me</h2>
+  <div class="mono lab">About</div><h2>About me</h2>
   <div class="about">
     <div>
-      <p>I’m S Santhosh Kumar, a Mechanical Engineering student at NIT Calicut. I’m passionate about mechanical design, CAD modelling and robotics.</p>
+      <p>I’m S Santhosh Kumar, a Mechanical Engineering student at NIT Calicut. I’m passionate about mechanical design and CAD modelling.</p>
       <p>I like taking an idea from sketch to a working model, and checking it with simulation and hands-on workshop work.</p>
     </div>
     <div><div class="mono" style="margin-bottom:12px">Skills</div>
@@ -80,9 +98,10 @@ footer{text-align:center;padding:30px 16px;border-top:1px solid var(--line)}
 </section>
 
 <section id="contact" class="contact">
-  <div class="mono">03 // Contact</div><h2>Get in touch</h2>
+  <div class="mono lab">Contact</div><h2>Get in touch</h2>
   <a class="big" href="mailto:mesanthosh07@gmail.com">mesanthosh07@gmail.com ↗</a>
   <a class="big" href="https://www.linkedin.com/in/santhosh-me-7307-chn/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  <a class="big" href="Santhosh_Kumar_ME_Resume.pdf" download>Download resume ↓</a>
 </section>
 <footer class="mono">© 2026 S Santhosh Kumar</footer>
 
@@ -100,12 +119,12 @@ var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,0.1,100);cam.po
 // studio-style gradient environment so the metal has something to reflect
 var c=document.createElement('canvas');c.width=512;c.height=256;var g=c.getContext('2d');
 var gr=g.createLinearGradient(0,0,0,256);
-gr.addColorStop(0,'#f2f6fa');gr.addColorStop(.45,'#222831');gr.addColorStop(.55,'#07090b');gr.addColorStop(1,'#8b96a3');
+gr.addColorStop(0,'#e3f4ff');gr.addColorStop(.45,'#1d2630');gr.addColorStop(.55,'#07090b');gr.addColorStop(1,'#4a90b8');
 g.fillStyle=gr;g.fillRect(0,0,512,256);
-g.fillStyle='rgba(255,255,255,.95)';[50,190,330,470].forEach(function(x){g.fillRect(x,30,22,130)});
+var cs=['#ffffff','#38bdf8','#ffffff','#7dd3fc'];[50,190,330,470].forEach(function(x,i){g.fillStyle=cs[i];g.fillRect(x,30,22,130)});
 var tex=new THREE.CanvasTexture(c);tex.mapping=THREE.EquirectangularReflectionMapping;
 scene.environment=new THREE.PMREMGenerator(r).fromEquirectangular(tex).texture;
-var key=new THREE.DirectionalLight(0xffffff,1.2);key.position.set(4,5,6);scene.add(key);
+var key=new THREE.DirectionalLight(0xffffff,1.2);key.position.set(4,5,6);scene.add(key);var rim=new THREE.DirectionalLight(0x38bdf8,1.4);rim.position.set(-5,2,-3);scene.add(rim);var warm=new THREE.DirectionalLight(0xdbeafe,.7);warm.position.set(5,-3,2);scene.add(warm);
 // decode embedded model
 var bin=atob(STL),buf=new Uint8Array(bin.length);
 for(var i=0;i<bin.length;i++)buf[i]=bin.charCodeAt(i);
@@ -126,5 +145,6 @@ new ResizeObserver(size).observe(el);size();
 }catch(err){el.insertAdjacentHTML('beforeend','<p class="mono" style="padding:20px">3D preview unavailable in this browser.</p>')}
 })();
 </script>
+<script>(function(){try{var els=document.querySelectorAll('section:not(.hero) h2,.card,.about,.contact a.big');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});els.forEach(function(el){el.classList.add('rv');io.observe(el)});document.documentElement.classList.add('js')}catch(e){}})();</script>
 </body>
 </html>
