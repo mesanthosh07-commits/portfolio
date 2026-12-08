@@ -95,6 +95,15 @@ dialog.lb::backdrop{background:rgba(5,7,10,.85)}
 dialog.lb img{display:block;width:100%;height:auto}
 dialog.lb p{margin:0;padding:12px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
 @media(max-width:560px){.ts{margin-left:14px}}
+html.gcur-on,html.gcur-on *{cursor:none!important}
+html.gcur-on input,html.gcur-on textarea{cursor:text!important}
+html.gcur-on dialog[open],html.gcur-on dialog[open] *{cursor:zoom-out!important}
+html.gcur-on:has(dialog[open]) .gcur{display:none}
+.gcur{position:fixed;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;pointer-events:none;z-index:9999;color:var(--accent);opacity:0;transition:opacity .2s,color .25s;will-change:transform;filter:drop-shadow(0 0 1px rgba(0,0,0,.55))}
+.gcur.on{opacity:1}
+.gcur svg{width:100%;height:100%;display:block;transition:transform .2s ease}
+.gcur.hov svg{transform:scale(1.3)}
+.gcur.dn svg{transform:scale(.8)}
 </style>
 <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 </head>
@@ -185,5 +194,6 @@ new ResizeObserver(size).observe(el);size();
 <script>(function(){try{var els=document.querySelectorAll('section:not(.hero) h2,.card,.about,.contact a.big');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});els.forEach(function(el){el.classList.add('rv');io.observe(el)});document.documentElement.classList.add('js')}catch(e){}})();</script>
 <script>(function(){var d=document.getElementById('lb'),i=document.getElementById('lbi');if(!d||!d.showModal)return;document.querySelectorAll('.zoom').forEach(function(b){b.addEventListener('click',function(){i.src=b.getAttribute('data-full');d.showModal()})});d.addEventListener('click',function(){d.close()})})();</script>
 <script>(function(){var b=document.getElementById('ts'),h=document.documentElement;if(!b)return;function lt(){return h.getAttribute('data-theme')==='light'}function sync(){b.setAttribute('aria-checked',lt()?'true':'false')}sync();b.addEventListener('click',function(){if(lt())h.removeAttribute('data-theme');else h.setAttribute('data-theme','light');sync();try{localStorage.setItem('theme',lt()?'light':'dark')}catch(e){}})})();</script>
+<script>(function(){if(!window.matchMedia||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;var g=document.createElement('div');g.className='gcur';g.setAttribute('aria-hidden','true');g.innerHTML='<svg viewBox="-12 -12 24 24"><mask id="gcm"><rect x="-12" y="-12" width="24" height="24" fill="#fff"/><circle r="3" fill="#000"/></mask><g fill="currentColor" mask="url(#gcm)"><circle r="7.6"/><rect x="-2.2" y="-11" width="4.4" height="22" rx="1"/><rect x="-2.2" y="-11" width="4.4" height="22" rx="1" transform="rotate(45)"/><rect x="-2.2" y="-11" width="4.4" height="22" rx="1" transform="rotate(90)"/><rect x="-2.2" y="-11" width="4.4" height="22" rx="1" transform="rotate(135)"/></g></svg>';document.body.appendChild(g);document.documentElement.classList.add('gcur-on');var x=0,y=0,cx=0,cy=0,rot=0,hov=false,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;addEventListener('mousemove',function(e){x=e.clientX;y=e.clientY;if(!g.classList.contains('on')){cx=x;cy=y;g.classList.add('on')}var t=e.target&&e.target.closest?e.target.closest('a,button,[role=switch]'):null;hov=!!t;g.classList.toggle('hov',hov)},{passive:true});document.documentElement.addEventListener('mouseleave',function(){g.classList.remove('on')});addEventListener('mousedown',function(){g.classList.add('dn')});addEventListener('mouseup',function(){g.classList.remove('dn')});(function tick(){cx+=(x-cx)*.45;cy+=(y-cy)*.45;if(!reduce){rot+=(hov?1:.4)+(Math.abs(x-cx)+Math.abs(y-cy))*.5}g.style.transform='translate3d('+cx+'px,'+cy+'px,0) rotate('+rot+'deg)';requestAnimationFrame(tick)})()})();</script>
 </body>
 </html>
